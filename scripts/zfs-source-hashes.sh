@@ -15,6 +15,7 @@ declare -A ZFS_TARBALL_SHA256S=(
   ["zfs-2.4.2"]="d03c3edd320993bb04d6ec2c8c7300b87487c7b10ff5742f13a437a5164ba718"
   ["zfs-2.4.3"]="7a07b47991a2028b5501fafc56a4c2a17204b5708d45262a38e825b91011e5a6"
   ["zfs-2.4.4"]="35d35aef04c7142f0baaadf1c9b711e4ceb174e7db588e099f2d55cec3536096"
+  ["zfs-2.4.5"]="7faccc69904bff980ae9f33cef5ce5b84b1d5acba0b09b0961be8418c3969154"
 )
 
 lookup_zfs_tarball_hash() {

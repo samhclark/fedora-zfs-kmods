@@ -32,6 +32,7 @@ declare -A COMPATIBILITY_MATRIX=(
   ["zfs-2.4.2"]="7.0"
   ["zfs-2.4.3"]="7.0"
   ["zfs-2.4.4"]="7.2"
+  ["zfs-2.4.5"]="7.3"
 )
 
 MAX_KERNEL=${COMPATIBILITY_MATRIX[$ZFS_VERSION]:-}

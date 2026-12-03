@@ -108,6 +108,7 @@ declare -A compatibility_matrix=(
     ["zfs-2.4.2"]="7.0"
     ["zfs-2.4.3"]="7.0"
     ["zfs-2.4.4"]="7.2"
+    ["zfs-2.4.5"]="7.3"
 )
 ```
 
